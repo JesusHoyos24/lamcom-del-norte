@@ -172,7 +172,7 @@ a.p{text-decoration:none;color:inherit}
   html{zoom:1.25}
   .it h3{font-size:1.4rem}
   .it p{font-size:1.1rem}
-  .it .btn{font-size:1.05rem;min-height:48px}
+  .it .btn{font-size:.95rem;min-height:36px;padding:0 18px;align-self:flex-start;border-radius:5px}
   .cat>.wrap>p{font-size:1.1rem}
   .chips a{font-size:1.05rem}
 }
