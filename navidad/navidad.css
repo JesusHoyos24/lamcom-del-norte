@@ -1,0 +1,28 @@
+/* Solo se carga durante las Ofertas Navideñas (ver navidad.js). */
+.nv-cinta{background:linear-gradient(90deg,#b3001b,#0b6b3a,#b3001b);color:#fff;font-family:var(--font,system-ui);font-weight:800;font-size:.85rem;letter-spacing:.04em;
+  text-align:center;padding:8px 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px}
+.nv-sep{opacity:.7}
+.nv-hero{position:relative;overflow:hidden;padding:0!important;background:radial-gradient(90% 130% at 0% 0%,#0b6b3a 0%,#073d22 70%);color:#fff;border-bottom:4px solid #d6001c}
+.nv-in{position:relative;z-index:1;padding-top:28px;padding-bottom:30px;text-align:center}
+.nv-eyebrow{color:#ffd76a;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.nv-in h2{font-size:clamp(1.8rem,5vw,2.8rem);margin:6px 0 8px;color:#fff}
+.nv-sub{color:#e9f5ee;max-width:60ch;margin:0 auto 18px}
+.nv-sub strong{color:#fff}
+.nv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:960px;margin:0 auto}
+.nv-card{display:block;border-radius:14px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.4);background:#fff;transition:transform .15s}
+.nv-card:hover{transform:translateY(-3px)}
+.nv-card img{display:block;width:100%;height:auto}
+.nv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;justify-content:center}
+.nv-btn{background:#d6001c;color:#fff}
+.nv-btn:hover{background:#ad0016}
+.nv-btn2{border-color:#fff;color:#fff}
+.nv-nieve{position:absolute;inset:0;pointer-events:none;z-index:0}
+.nv-nieve i{position:absolute;top:-12px;left:var(--x);width:7px;height:7px;border-radius:50%;background:#fff;opacity:.85;
+  animation:nv-cae var(--t) linear var(--d) infinite}
+.nv-nieve i:nth-child(3n){width:4px;height:4px}
+@keyframes nv-cae{to{transform:translate(18px,520px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.nv-nieve{display:none}}
+@media (max-width:720px){
+  .nv-sep{display:none}
+  .nv-grid{grid-template-columns:1fr;max-width:420px}
+}
